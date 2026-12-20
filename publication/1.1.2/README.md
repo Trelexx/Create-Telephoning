@@ -13,7 +13,7 @@
 
 | Кадр | Подпись | English caption |
 |---|---|---|
-| [01](gallery/01-station.png) | Два телефона и работающая АТС в стойке Create: Computer Energetics. | Two desk phones and a working exchange in a Create: Computer Energetics rack. |
+| [01](gallery/01-station.png) | Два телефона и работающая АТС в стойке CC:Computer Energetics. | Two desk phones and a working exchange in a CC:Computer Energetics rack. |
 | [02](gallery/02-rotary.png) | Дисковый телефон с импульсным набором. | A rotary phone with pulse dialing. |
 | [03](gallery/03-office.png) | Офисный телефон с дисплеем и тональным набором. | A push-button desk phone with a display and DTMF dialing. |
 | [04](gallery/04-call.png) | Обе трубки сняты. Абоненты соединены. | Both receivers are off the hook during a call. |

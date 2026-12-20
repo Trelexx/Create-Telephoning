@@ -1,4 +1,4 @@
--- Create: Computer Energetics directory mirror. The authority for switching remains on the server.
+-- CC:Computer Energetics directory mirror. The authority for switching remains on the server.
 print("Waiting for CEE telephone directory...")
 local previous = {}
 while true do
