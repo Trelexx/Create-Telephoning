@@ -9,7 +9,7 @@ Put a rotary phone in the control room and a desk phone on the factory floor. Ru
 ## From two phones to a network of exchanges
 
 - **Two ways to dial.** The office phone supports touch-tone dialing and redial. On the rotary phone, you can hear the pulses as the dial returns. Call history tracks incoming, outgoing and missed calls.
-- **Four modules for the existing C:EE Computing Server Rack.** The exchange assigns extensions and routes calls. The switch connects phones, the server stores the directory and the gateway links exchanges with different area codes.
+- **Four modules for the existing Create: Computer Energetics Server Rack.** The exchange assigns extensions and routes calls. The switch connects phones, the server stores the directory and the gateway links exchanges with different area codes.
 - **Operator controls.** Use the exchange panel or a separate terminal to assign numbers, monitor active calls and manage routes to neighboring exchanges. The exchange owner and server operators can change settings.
 - **Sound and status lights.** Switch to relay mode to hear mechanical clicks as calls connect, or use digital mode for electronic tones. LEDs indicate startup, readiness, activity and faults.
 - **CC: Tweaked integration.** A running CEE computer can replace the telephone server. Run `telephoning` to export numbers and coordinates as a CSV file to the computer’s disk or a mounted memory module.
@@ -23,7 +23,7 @@ Use [NeoForge](https://neoforged.net/) 21.1.268. Place `create_telephoning-1.1.2
 | [Create](https://modrinth.com/mod/create/) | 6.0.10 |
 | [Create: Electro Energetics](https://modrinth.com/mod/create-electro-energetics/version/ZMfRgLy5) | Exactly 1.21.1-1.1.4 |
 | [CC: Tweaked](https://modrinth.com/mod/cc-tweaked) | 1.122.0, the `forge` build |
-| C:EE Computing by newclear (ComputerCraft CEE Addon) | Exactly 1.0.43, file `CEE-Computing-100MB.jar` |
+| [Create: Computer Energetics](https://discord.gg/dfxk5T2Bry) by newclear | Exactly 1.0.43, file `computercraft_cee_addon-1.0.0+86f9ab3.jar` |
 
 **For voice calls**, install [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) 2.6.28 on the server and both callers’ clients. Follow the [server setup guide](https://modrepo.de/minecraft/voicechat/wiki/server_setup). Without voice chat, you can still dial, hear phones ring and answer calls. Telephoning stores call details but does not record conversations to disk.
 
@@ -31,9 +31,9 @@ Use [NeoForge](https://neoforged.net/) 21.1.268. Place `create_telephoning-1.1.2
 
 ## Your first call
 
-1. Hold the exchange module and right-click an empty slot on the front of a C:EE Computing Server Rack. Repeat with the telephone server and switch.
+1. Hold the exchange module and right-click an empty slot on the front of a Create: Computer Energetics Server Rack. Repeat with the telephone server and switch.
 2. Supply 120 V to the modules in the CEE simulation or turn on a connected rack power supply. Phones draw power from the line.
-3. Use C:EE Computing data cables to connect the gold DATA ports as shown below. Modules in the same rack still need data cables.
+3. Use Create: Computer Energetics data cables to connect the gold DATA ports as shown below. Modules in the same rack still need data cables.
 
 ```text
 Server ── Exchange ── Switch ── Office phone

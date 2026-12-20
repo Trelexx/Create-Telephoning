@@ -7,10 +7,10 @@
          │           │                 │
       терминал    сервер          компьютер CEE
                                         │
-                               память CEE Computing
+                               память Create: Computer Energetics
 ```
 
-## Интеграция CEE Computing 1.0.43
+## Интеграция Create: Computer Energetics 1.0.43
 
 В поставленном JAR закрытое перечисление CEEServerRackBlockEntity.Kind. Изменения в исходные JAR не вносятся. RackEntityMixin выбирает для RackItem тип HUB, предоставляющий CEERackHub со штатными контактами, собственным питанием и подключением к CEERackBus. Это общая аппаратная основа четырёх модулей. Телефонные роли реализуют Endpoint, Topology и Exchange. Потребление и пороги напряжения у новых модулей определяет штатная схема HUB. При выборе режима ожидания программа отключает телефонный маршрут.
 
@@ -47,7 +47,7 @@ RackSignals сообщает устройствам CEE о работе моду
 
 ## Проверенные интерфейсы
 
-Сетевые пакеты реализованы по [документации NeoForge 1.21.1](https://docs.neoforged.net/docs/1.21.1/networking/). Для голосовой части использованы [описание Simple Voice Chat API](https://modrepo.de/minecraft/voicechat/api/overview) и [исходники API для 1.21.1](https://github.com/henkelmax/simple-voice-chat/tree/1.21.1/api). Точки расширения Create и CEE сравнивались с [веткой Create для 1.21.1](https://github.com/Creators-of-Create/Create/tree/mc1.21.1/dev) и [репозиторием CEE](https://github.com/george8188625/Create-Electro-Energetics). Точные сигнатуры, условия загрузки и работа кабелей проверялись на локальных сборках из списка SHA-256. Для ComputerCraft CEE Addon использовался предоставленный JAR 1.0.43. Внешней гарантии стабильности его внутренних классов нет.
+Сетевые пакеты реализованы по [документации NeoForge 1.21.1](https://docs.neoforged.net/docs/1.21.1/networking/). Для голосовой части использованы [описание Simple Voice Chat API](https://modrepo.de/minecraft/voicechat/api/overview) и [исходники API для 1.21.1](https://github.com/henkelmax/simple-voice-chat/tree/1.21.1/api). Точки расширения Create и CEE сравнивались с [веткой Create для 1.21.1](https://github.com/Creators-of-Create/Create/tree/mc1.21.1/dev) и [репозиторием CEE](https://github.com/george8188625/Create-Electro-Energetics). Точные сигнатуры, условия загрузки и работа кабелей проверялись на локальных сборках из списка SHA-256. Для Create: Computer Energetics использовался предоставленный JAR 1.0.43. Внешней гарантии стабильности его внутренних классов нет.
 
 ## Почта и интерфейс 1.2.0
 

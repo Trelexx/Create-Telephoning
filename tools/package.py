@@ -13,6 +13,7 @@ res=Path('src/main/resources')
 def digest(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 for row in Path('dependencies.sha256').read_text().splitlines():
+    if row.startswith("#"): continue
     expected,filename=row.split('  ')
     assert digest(Path('libs')/filename)==expected.lower(),filename
 with zipfile.ZipFile(jar) as z:
@@ -33,7 +34,7 @@ with zipfile.ZipFile(jar) as z:
     assert objects[prefix+'lang/en_us.json'].keys()==objects[prefix+'lang/ru_ru.json'].keys()
     # Validate that the skin bindings resolve in the installed dependency and
     # every item uses the exact same mesh in the inventory and in CEE bays.
-    with zipfile.ZipFile('libs/CEE-Computing-100MB.jar') as cee:
+    with zipfile.ZipFile('libs/computercraft_cee_addon-1.0.0+86f9ab3.jar') as cee:
         reference=json.loads(cee.read('assets/computercraft_cee_addon/models/block/cee_computer_module_item.json'))['elements'][0]
         for role in ('exchange','switch','server','gateway'):
             key='block/module_'+role
@@ -83,6 +84,9 @@ with zipfile.ZipFile(jar) as z:
     for folder in ('recipe','loot_table/blocks'):
         assert sum(k.startswith('data/create_telephoning/'+folder+'/') and k.endswith('.json') for k in content)==(9 if folder=='recipe' else 7)
     print(len(classes),'Java 21 classes;',len(objects),'JSON files;',len(sounds),'mono OGG files. OK')
+release=Path('releases')/jar.name
+release.parent.mkdir(exist_ok=True)
+shutil.copyfile(jar,release)
 copy=out/jar.name
 shutil.copyfile(jar,copy)
 assert digest(copy)==digest(jar)

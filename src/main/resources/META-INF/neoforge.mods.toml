@@ -7,7 +7,7 @@ modId="create_telephoning"
 version="1.2.0"
 displayName="Create: Telephoning"
 logoFile="telephoning.png"
-description='''Wired exchanges, desk phones and private voice circuits for CEE Computing.'''
+description='''Wired exchanges, desk phones and private voice circuits for Create: Computer Energetics.'''
 
 [[dependencies.create_telephoning]]
 modId="neoforge"
@@ -46,6 +46,7 @@ side="BOTH"
 
 [[dependencies.create_telephoning]]
 modId="computercraft_cee_addon"
+reason="Create: Computer Energetics (computercraft_cee_addon-1.0.0+86f9ab3.jar) - https://discord.gg/dfxk5T2Bry"
 type="required"
 versionRange="[1.0.43]"
 ordering="AFTER"
