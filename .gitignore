@@ -1,0 +1,12 @@
+/.gradle/
+/build/
+/.work/
+/run/
+/libs/
+/dist/
+/.idea/
+*.iml
+
+__pycache__/
+*.pyc
+.env*

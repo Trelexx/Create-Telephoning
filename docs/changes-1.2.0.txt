@@ -1,0 +1,26 @@
+Create: Telephoning 1.2.0 Alpha
+Minecraft Java 1.21.1 · NeoForge 21.1.268
+
+RU
+
+Во вкладке появились три иллюстрированных раздела. Прокрутите список вниз, чтобы увидеть компоненты.
+
+На обоих телефонах теперь есть автоответчик. Откройте «Почта» на аппарате, который вы поставили, выберите задержку 5, 10 или 20 секунд и при желании запишите приветствие до 10 секунд. По умолчанию автоответчик выключен.
+
+Звонящий может оставить сообщение длительностью до 20 секунд. Нажмите «Начать запись», говорите через Simple Voice Chat и нажмите «Отправить». В ящике пять мест. Только владелец аппарата может прослушивать и удалять сообщения в игре.
+
+Обычные разговоры не записываются. Отправленные сообщения и сохранённые приветствия хранятся в данных мира на сервере. Разрушение телефона удаляет почту. Для отключения функции на сервере установите allowVoicemail = false.
+
+Обновите мод на клиенте и на сервере одновременно. Перед обновлением сделайте копию мира.
+
+EN
+
+The creative tab now has three illustrated sections. Scroll down to find the components.
+
+Both phones now support an answering machine. Open Mail on a phone you placed, choose a 5, 10 or 20 second delay and optionally record a greeting of up to 10 seconds. The answering machine is off by default.
+
+Callers can leave messages up to 20 seconds long. Select Start recording, speak using Simple Voice Chat and select Send. Each mailbox holds five messages. Only the player who placed the phone can play or delete its messages in game.
+
+Live calls are not recorded. Sent messages and saved greetings are stored in the world data on the server. Breaking the phone clears its mailbox. Server owners can disable the feature with allowVoicemail = false.
+
+Update clients and servers together. Back up your world before updating.

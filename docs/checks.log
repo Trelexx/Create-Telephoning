@@ -1,0 +1,44 @@
+[stylefull]
+[23:00:03] [modloading-worker-0/INFO] [voicechat/]: [voicechat/PluginManager] Registering events for 'create_telephoning'
+[23:00:05] [main/INFO] [minecraft/RecipeManager]: Loaded 3052 recipes
+[23:00:07] [Server thread/INFO] [minecraft/GameTestServer]: Started game test server
+[23:00:08] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'rack:0' (1 tests)...
+[23:00:11] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'defaultBatch:0' (3 tests)...
+[23:00:13] [Server thread/INFO] [minecraft/GameTestServer]: ========= 4 GAME TESTS COMPLETE IN 5.284 s ======================
+[23:00:13] [Server thread/INFO] [minecraft/GameTestServer]: All 4 required tests passed :)
+BUILD SUCCESSFUL in 39s
+
+[stylebase]
+[23:00:43] [main/INFO] [minecraft/RecipeManager]: Loaded 3052 recipes
+[23:00:45] [Server thread/INFO] [minecraft/GameTestServer]: Started game test server
+[23:00:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'rack:0' (1 tests)...
+[23:00:49] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'defaultBatch:0' (2 tests)...
+[23:00:50] [Server thread/INFO] [minecraft/GameTestServer]: ========= 3 GAME TESTS COMPLETE IN 5.421 s ======================
+[23:00:50] [Server thread/INFO] [minecraft/GameTestServer]: All 3 required tests passed :)
+BUILD SUCCESSFUL in 38s
+
+[style3]
+CT preview: both Ponder structures loaded; seven entries registered
+[23:01:53] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 3051 recipes
+CT live: creative tab contains 9 entries, office icon
+CT live: bays 2 2 2 4 running=true
+CT live: heard [fan, hum, office_back, office_connect, office_dtmf0, office_dtmf1, office_end, office_lift, rack_mechanical, rack_ready, rack_shutdown, rack_startup, rack_warning, rotary_connect, rotary_down, rotary_end, rotary_lift, rotary_pulse0, rotary_ring] loops=2 stopped=true
+CT live: powered=true menu=true retro=true cut=true
+BUILD SUCCESSFUL in 1m 6s
+
+[stylerelease]
+> Task :jarJar NO-SOURCE
+> Task :jar
+> Task :build
+BUILD SUCCESSFUL in 6s
+
+[1.1.2 gallery]
+		Create: Telephoning 1.1.2 (create_telephoning)
+CT live: creative tab contains 9 entries, office icon
+CT gallery complete
+BUILD SUCCESSFUL in 1m 4s
+
+[1.1.2 release]
+> Task :jarJar NO-SOURCE
+> Task :jar
+BUILD SUCCESSFUL in 4s

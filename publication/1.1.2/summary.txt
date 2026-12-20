@@ -1,0 +1,5 @@
+RU
+Create: Telephoning — альфа 1.1.2. Соберите проводную телефонную сеть, установите АТС в стойку C:EE Computing и звоните другим игрокам через Simple Voice Chat.
+
+EN
+Create: Telephoning — Alpha 1.1.2. Build a wired phone network, mount an exchange in a C:EE Computing rack and call other players through Simple Voice Chat.

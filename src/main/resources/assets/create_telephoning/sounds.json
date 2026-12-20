@@ -1,0 +1,290 @@
+{
+  "office_lift": {
+    "subtitle": "tel.sound.lift",
+    "sounds": [
+      "create_telephoning:office_lift"
+    ]
+  },
+  "office_down": {
+    "subtitle": "tel.sound.down",
+    "sounds": [
+      "create_telephoning:office_down"
+    ]
+  },
+  "office_key": {
+    "subtitle": "tel.sound.key",
+    "sounds": [
+      "create_telephoning:office_key"
+    ]
+  },
+  "office_dial": {
+    "subtitle": "tel.sound.dial",
+    "sounds": [
+      "create_telephoning:office_dial"
+    ]
+  },
+  "office_tone": {
+    "subtitle": "tel.sound.tone",
+    "sounds": [
+      "create_telephoning:office_tone"
+    ]
+  },
+  "office_back": {
+    "subtitle": "tel.sound.back",
+    "sounds": [
+      "create_telephoning:office_back"
+    ]
+  },
+  "office_busy": {
+    "subtitle": "tel.sound.busy",
+    "sounds": [
+      "create_telephoning:office_busy"
+    ]
+  },
+  "office_error": {
+    "subtitle": "tel.sound.error",
+    "sounds": [
+      "create_telephoning:office_error"
+    ]
+  },
+  "office_end": {
+    "subtitle": "tel.sound.end",
+    "sounds": [
+      "create_telephoning:office_end"
+    ]
+  },
+  "office_ring": {
+    "subtitle": "tel.sound.ring",
+    "sounds": [
+      "create_telephoning:office_ring"
+    ]
+  },
+  "office_connect": {
+    "subtitle": "tel.sound.connect",
+    "sounds": [
+      "create_telephoning:office_connect"
+    ]
+  },
+  "office_dtmf0": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf0"
+    ]
+  },
+  "office_dtmf1": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf1"
+    ]
+  },
+  "office_dtmf2": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf2"
+    ]
+  },
+  "office_dtmf3": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf3"
+    ]
+  },
+  "office_dtmf4": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf4"
+    ]
+  },
+  "office_dtmf5": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf5"
+    ]
+  },
+  "office_dtmf6": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf6"
+    ]
+  },
+  "office_dtmf7": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf7"
+    ]
+  },
+  "office_dtmf8": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf8"
+    ]
+  },
+  "office_dtmf9": {
+    "subtitle": "tel.sound.dtmf",
+    "sounds": [
+      "create_telephoning:office_dtmf9"
+    ]
+  },
+  "rotary_lift": {
+    "subtitle": "tel.sound.lift",
+    "sounds": [
+      "create_telephoning:rotary_lift"
+    ]
+  },
+  "rotary_down": {
+    "subtitle": "tel.sound.down",
+    "sounds": [
+      "create_telephoning:rotary_down"
+    ]
+  },
+  "rotary_key": {
+    "subtitle": "tel.sound.key",
+    "sounds": [
+      "create_telephoning:rotary_key"
+    ]
+  },
+  "rotary_dial": {
+    "subtitle": "tel.sound.dial",
+    "sounds": [
+      "create_telephoning:rotary_dial"
+    ]
+  },
+  "rotary_tone": {
+    "subtitle": "tel.sound.tone",
+    "sounds": [
+      "create_telephoning:rotary_tone"
+    ]
+  },
+  "rotary_back": {
+    "subtitle": "tel.sound.back",
+    "sounds": [
+      "create_telephoning:rotary_back"
+    ]
+  },
+  "rotary_busy": {
+    "subtitle": "tel.sound.busy",
+    "sounds": [
+      "create_telephoning:rotary_busy"
+    ]
+  },
+  "rotary_error": {
+    "subtitle": "tel.sound.error",
+    "sounds": [
+      "create_telephoning:rotary_error"
+    ]
+  },
+  "rotary_end": {
+    "subtitle": "tel.sound.end",
+    "sounds": [
+      "create_telephoning:rotary_end"
+    ]
+  },
+  "rotary_ring": {
+    "subtitle": "tel.sound.ring",
+    "sounds": [
+      "create_telephoning:rotary_ring"
+    ]
+  },
+  "rotary_connect": {
+    "subtitle": "tel.sound.connect",
+    "sounds": [
+      "create_telephoning:rotary_connect"
+    ]
+  },
+  "rotary_pulse0": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse0"
+    ]
+  },
+  "rotary_pulse1": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse1"
+    ]
+  },
+  "rotary_pulse2": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse2"
+    ]
+  },
+  "rotary_pulse3": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse3"
+    ]
+  },
+  "rotary_pulse4": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse4"
+    ]
+  },
+  "rotary_pulse5": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse5"
+    ]
+  },
+  "rotary_pulse6": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse6"
+    ]
+  },
+  "rotary_pulse7": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse7"
+    ]
+  },
+  "rotary_pulse8": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse8"
+    ]
+  },
+  "rotary_pulse9": {
+    "subtitle": "tel.sound.pulse",
+    "sounds": [
+      "create_telephoning:rotary_pulse9"
+    ]
+  },
+  "rack_ready": {
+    "subtitle": "tel.sound.ready",
+    "sounds": [
+      "create_telephoning:rack_ready"
+    ]
+  },
+  "rack_beep": {
+    "subtitle": "tel.sound.beep",
+    "sounds": [
+      "create_telephoning:rack_beep"
+    ]
+  },
+  "rack_warning": {
+    "subtitle": "tel.sound.warning",
+    "sounds": [
+      "create_telephoning:rack_warning"
+    ]
+  },
+  "rack_mechanical": {
+    "subtitle": "tel.sound.mechanical",
+    "sounds": [
+      "create_telephoning:rack_mechanical"
+    ]
+  },
+  "rack_startup": {
+    "subtitle": "tel.sound.startup",
+    "sounds": [
+      "create_telephoning:rack_startup"
+    ]
+  },
+  "rack_shutdown": {
+    "subtitle": "tel.sound.shutdown",
+    "sounds": [
+      "create_telephoning:rack_shutdown"
+    ]
+  }
+}

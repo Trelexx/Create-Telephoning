@@ -1,0 +1,719 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "bus": "computercraft_cee_addon:block/cee_data_hub",
+  "case": "computercraft_cee_addon:block/cee_computer_module",
+  "particle": "#case"
+ },
+ "elements": [
+  {
+   "name": "stamped chassis",
+   "from": [
+    2,
+    0,
+    1
+   ],
+   "to": [
+    14,
+    4,
+    15
+   ],
+   "faces": {
+    "up": {
+     "texture": "#case",
+     "uv": [
+      0.0,
+      1.5,
+      6.0,
+      8.5
+     ],
+     "rotation": 180
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      10.0,
+      4.0,
+      16.0,
+      11.0
+     ]
+    },
+    "north": {
+     "texture": "#case",
+     "uv": [
+      0.0,
+      8.0,
+      6.0,
+      10.0
+     ]
+    },
+    "east": {
+     "texture": "#case",
+     "uv": [
+      16.0,
+      2.0,
+      9.0,
+      4.0
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      9.0,
+      0.0,
+      16.0,
+      2.0
+     ]
+    }
+   }
+  },
+  {
+   "name": "recess",
+   "from": [
+    2.02,
+    0.03,
+    15
+   ],
+   "to": [
+    13.98,
+    3.97,
+    13
+   ],
+   "faces": {
+    "south": {
+     "texture": "#bus",
+     "uv": [
+      0.0,
+      8.5,
+      6.0,
+      10.5
+     ],
+     "rotation": 180
+    },
+    "up": {
+     "texture": "#bus",
+     "uv": [
+      6.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "down": {
+     "texture": "#bus",
+     "uv": [
+      10.0,
+      4.0,
+      9.0,
+      10.0
+     ],
+     "rotation": 90
+    },
+    "east": {
+     "texture": "#bus",
+     "uv": [
+      15.0,
+      2.0,
+      16.0,
+      4.0
+     ]
+    },
+    "west": {
+     "texture": "#bus",
+     "uv": [
+      15.0,
+      2.0,
+      16.0,
+      0.0
+     ],
+     "rotation": 180
+    }
+   }
+  },
+  {
+   "name": "power, return and rear data",
+   "from": [
+    3,
+    1,
+    13
+   ],
+   "to": [
+    13,
+    3,
+    15
+   ],
+   "faces": {
+    "south": {
+     "texture": "#bus",
+     "uv": [
+      0.5,
+      9.0,
+      5.5,
+      10.0
+     ],
+     "rotation": 180
+    },
+    "east": {
+     "texture": "#bus",
+     "uv": [
+      1.5,
+      9.0,
+      0.5,
+      10.0
+     ],
+     "rotation": 180
+    },
+    "west": {
+     "texture": "#bus",
+     "uv": [
+      4.5,
+      9.0,
+      5.5,
+      10.0
+     ],
+     "rotation": 270
+    },
+    "up": {
+     "texture": "#bus",
+     "uv": [
+      0.5,
+      10.0,
+      5.5,
+      9.0
+     ],
+     "rotation": 180
+    },
+    "down": {
+     "texture": "#bus",
+     "uv": [
+      0.5,
+      10.0,
+      5.5,
+      9.0
+     ],
+     "rotation": 180
+    }
+   }
+  },
+  {
+   "name": "red contact",
+   "from": [
+    3,
+    1,
+    -0.5
+   ],
+   "to": [
+    5,
+    3,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      0.5,
+      7.0,
+      1.5
+     ]
+    },
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      0.0,
+      7.0,
+      1.0
+     ],
+     "rotation": 180
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      0.5,
+      7.0,
+      1.5
+     ],
+     "rotation": 180
+    },
+    "east": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      0.5,
+      8.0,
+      1.5
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      8.0,
+      0.5,
+      9.0,
+      1.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "graphite contact",
+   "from": [
+    5,
+    1,
+    -0.5
+   ],
+   "to": [
+    7,
+    3,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      2.5,
+      7.0,
+      3.5
+     ]
+    },
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      2.0,
+      7.0,
+      3.0
+     ],
+     "rotation": 180
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      2.5,
+      7.0,
+      3.5
+     ],
+     "rotation": 180
+    },
+    "east": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      2.5,
+      8.0,
+      3.5
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      8.0,
+      2.5,
+      9.0,
+      3.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "graphite contact",
+   "from": [
+    7,
+    1,
+    -0.5
+   ],
+   "to": [
+    9,
+    3,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      2.5,
+      7.0,
+      3.5
+     ]
+    },
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      2.0,
+      7.0,
+      3.0
+     ],
+     "rotation": 180
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      2.5,
+      7.0,
+      3.5
+     ],
+     "rotation": 180
+    },
+    "east": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      2.5,
+      8.0,
+      3.5
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      8.0,
+      2.5,
+      9.0,
+      3.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "red contact",
+   "from": [
+    9,
+    1,
+    -0.5
+   ],
+   "to": [
+    11,
+    3,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      0.5,
+      7.0,
+      1.5
+     ]
+    },
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      0.0,
+      7.0,
+      1.0
+     ],
+     "rotation": 180
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      0.5,
+      7.0,
+      1.5
+     ],
+     "rotation": 180
+    },
+    "east": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      0.5,
+      8.0,
+      1.5
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      8.0,
+      0.5,
+      9.0,
+      1.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "lip",
+   "from": [
+    3,
+    0.5,
+    -1
+   ],
+   "to": [
+    7,
+    0.5,
+    1
+   ],
+   "faces": {
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      6.0,
+      7.0,
+      8.0
+     ],
+     "rotation": 90
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      6.0
+     ],
+     "rotation": 270
+    }
+   }
+  },
+  {
+   "name": "lip",
+   "from": [
+    3,
+    3.5,
+    -1
+   ],
+   "to": [
+    7,
+    3.5,
+    1
+   ],
+   "faces": {
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      6.0,
+      7.0,
+      8.0
+     ],
+     "rotation": 90
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      6.0
+     ],
+     "rotation": 270
+    }
+   }
+  },
+  {
+   "name": "guard",
+   "from": [
+    2.5,
+    0,
+    -1
+   ],
+   "to": [
+    2.5,
+    4,
+    1
+   ],
+   "faces": {
+    "east": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      10.0
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      8.0,
+      6.0,
+      10.0
+     ]
+    }
+   }
+  },
+  {
+   "name": "guard",
+   "from": [
+    7.5,
+    0,
+    -1
+   ],
+   "to": [
+    7.5,
+    4,
+    1
+   ],
+   "faces": {
+    "east": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      10.0
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      8.0,
+      6.0,
+      10.0
+     ]
+    }
+   }
+  },
+  {
+   "name": "lip",
+   "from": [
+    7,
+    0.5,
+    -1
+   ],
+   "to": [
+    11,
+    0.5,
+    1
+   ],
+   "faces": {
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      6.0,
+      7.0,
+      8.0
+     ],
+     "rotation": 90
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      6.0
+     ],
+     "rotation": 270
+    }
+   }
+  },
+  {
+   "name": "lip",
+   "from": [
+    7,
+    3.5,
+    -1
+   ],
+   "to": [
+    11,
+    3.5,
+    1
+   ],
+   "faces": {
+    "up": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      6.0,
+      7.0,
+      8.0
+     ],
+     "rotation": 90
+    },
+    "down": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      6.0
+     ],
+     "rotation": 270
+    }
+   }
+  },
+  {
+   "name": "guard",
+   "from": [
+    6.5,
+    0,
+    -1
+   ],
+   "to": [
+    6.5,
+    4,
+    1
+   ],
+   "faces": {
+    "east": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      10.0
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      8.0,
+      6.0,
+      10.0
+     ]
+    }
+   }
+  },
+  {
+   "name": "pull tab",
+   "from": [
+    13.5,
+    0,
+    -1
+   ],
+   "to": [
+    13.5,
+    4,
+    1
+   ],
+   "faces": {
+    "east": {
+     "texture": "#case",
+     "uv": [
+      6.0,
+      8.0,
+      7.0,
+      10.0
+     ]
+    },
+    "west": {
+     "texture": "#case",
+     "uv": [
+      7.0,
+      8.0,
+      6.0,
+      10.0
+     ]
+    }
+   }
+  }
+ ]
+}

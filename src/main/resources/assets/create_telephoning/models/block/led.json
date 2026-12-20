@@ -1,0 +1,42 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "green": "create_telephoning:block/green",
+  "iron": "create_telephoning:block/iron",
+  "particle": "#iron"
+ },
+ "elements": [
+  {
+   "from": [
+    2.36,
+    1.27,
+    0.85
+   ],
+   "to": [
+    3.34,
+    1.67,
+    0.88
+   ],
+   "faces": {
+    "up": {
+     "texture": "#green"
+    },
+    "down": {
+     "texture": "#green"
+    },
+    "north": {
+     "texture": "#green"
+    },
+    "south": {
+     "texture": "#green"
+    },
+    "east": {
+     "texture": "#green"
+    },
+    "west": {
+     "texture": "#green"
+    }
+   }
+  }
+ ]
+}

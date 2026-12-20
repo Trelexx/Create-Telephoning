@@ -1,0 +1,12 @@
+{
+ "replace": false,
+ "values": [
+  "create_telephoning:exchange",
+  "create_telephoning:switch",
+  "create_telephoning:server",
+  "create_telephoning:gateway",
+  "create_telephoning:terminal",
+  "create_telephoning:office",
+  "create_telephoning:rotary"
+ ]
+}

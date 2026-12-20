@@ -1,0 +1,11 @@
+Create: Telephoning
+
+All rights reserved.
+
+The original code, documentation and assets of this project are reserved
+to their respective rights holders. No permission to copy, modify or
+redistribute this material is granted except as expressly authorized
+by its rights holders or permitted by applicable law.
+
+Third-party components and materials retain their own licenses.
+This notice does not change rights granted under previous releases.

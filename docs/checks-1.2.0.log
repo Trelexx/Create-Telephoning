@@ -1,0 +1,15 @@
+mailfull3
+[17:20:36] [Server thread/INFO] [minecraft/GameTestServer]: All 5 required tests passed :)
+BUILD SUCCESSFUL in 40s
+
+mailbase
+[17:21:18] [Server thread/INFO] [minecraft/GameTestServer]: All 4 required tests passed :)
+BUILD SUCCESSFUL in 37s
+
+mailclient3
+CT live: creative tab contains 9 entries, office icon
+CT live: owner selected 5 s voicemail delay
+CT live: bays 2 2 2 4 running=true
+CT live: heard [fan, hum, office_back, office_connect, office_dtmf0, office_dtmf1, office_end, office_lift, rack_mechanical, rack_ready, rack_shutdown, rack_startup, rack_warning, rotary_connect, rotary_down, rotary_end, rotary_lift, rotary_pulse0, rotary_ring] loops=2 stopped=true
+CT live: powered=true menu=true retro=true cut=true
+BUILD SUCCESSFUL in 1m 16s

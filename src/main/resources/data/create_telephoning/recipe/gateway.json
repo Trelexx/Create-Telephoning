@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  " C ",
+  "TAT",
+  " B "
+ ],
+ "key": {
+  "C": {
+   "item": "create_telephoning:line_card"
+  },
+  "A": {
+   "item": "minecraft:ender_pearl"
+  },
+  "T": {
+   "item": "create:electron_tube"
+  },
+  "B": {
+   "item": "create:brass_casing"
+  }
+ },
+ "result": {
+  "id": "create_telephoning:gateway",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "redstone",
+ "ingredients": [
+  {
+   "item": "create:cogwheel"
+  },
+  {
+   "item": "computercraft_cee_addon:data_cable"
+  },
+  {
+   "item": "minecraft:copper_ingot"
+  }
+ ],
+ "result": {
+  "id": "create_telephoning:dial_unit",
+  "count": 2
+ }
+}

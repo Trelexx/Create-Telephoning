@@ -1,0 +1,55 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+group = 'dev.telephoning'
+version = '1.2.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.268'
+    runs {
+        client {
+            client()
+            if (project.hasProperty("gallery")) systemProperty 'telephoning.gallery', 'true'
+            if (project.hasProperty("worldcheck")) systemProperty 'telephoning.live', 'true'
+            if (project.hasProperty("preview")) systemProperty 'telephoning.preview', 'true'
+        }
+        server { server(); programArgument '--nogui' }
+        gameTestServer { type = 'gameTestServer'; systemProperty 'neoforge.enabledGameTestNamespaces', 'create_telephoning' }
+    }
+    mods {
+        create_telephoning { sourceSet sourceSets.main }
+    }
+}
+def nested = tasks.register('nested', Copy) {
+    from({zipTree(file('libs/create-1.21.1-6.0.10.jar'))})
+    include 'META-INF/jarjar/*.jar'
+    into layout.buildDirectory.dir('dependencies')
+}
+dependencies {
+    def disabled = []
+    if (project.hasProperty('noVoice')) disabled.add('voicechat-*.jar')
+    if (project.hasProperty('noJei')) disabled.addAll(['jei-*.jar','mezz_config-*.jar'])
+    implementation fileTree(dir:'libs',include:'*.jar',exclude: disabled)
+    if (!disabled.empty) compileOnly fileTree(dir:'libs',include:disabled)
+    compileOnly files(provider { fileTree(layout.buildDirectory.dir('dependencies')) {include '**/*.jar'} }).builtBy(nested)
+}
+if (project.hasProperty("testNetwork")) {
+    sourceSets.main.java.srcDir 'src/gametest/java'
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+    if (!project.hasProperty('noVoice')) sourceSets.main.java.srcDir 'src/voicetest/java'
+}
+if (project.hasProperty("localAssets")) {
+    tasks.matching { it.name in ['prepareGameTestServerRun','prepareClientRun','prepareServerRun'] }.configureEach {
+        assetProperties.set(file(project.property("localAssets")))
+    }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+tasks.named('jar') {
+    exclude '**/RackTests*.class', '**/LineTests*.class', '**/AudioTests*.class', '**/ClientCheck*.class', '**/structure/bench.nbt'
+}
